@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Club & Web Development - Join Us</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-brand">
+            <img src="logo.png" alt="Coding Club Logo">
+            <span>Coding Club & Web Development</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="events.html">Events</a>
+            <a href="join.html" class="active join-btn-nav">Join Us</a>
+        </div>
+    </nav>
+
+    <header>
+        <h1>Join Our Coding Community</h1>
+        <p>Fill out the membership form below to become an official club member</p>
+    </header>
+
+    <main>
+        <section class="card-section">
+            <h2 class="center-title">Membership Registration Form</h2>
+            <p class="section-sub">Open to all university students passionate about coding and web design</p>
+
+            <form action="#" method="post">
+                <div>
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                </div>
+
+                <div>
+                    <label for="email">University Email</label>
+                    <input type="email" id="email" name="email" placeholder="example@university.edu" required>
+                </div>
+
+                <div>
+                    <label for="studentId">Student ID</label>
+                    <input type="text" id="studentId" name="studentId" placeholder="Enter your student ID number" required>
+                </div>
+
+                <div>
+                    <label for="academicYear">Academic Year</label>
+                    <select id="academicYear" name="academicYear" required>
+                        <option value="">-- Select Academic Year --</option>
+                        <option value="First Year">First Year</option>
+                        <option value="Second Year">Second Year</option>
+                        <option value="Third Year">Third Year</option>
+                        <option value="Fourth Year">Fourth Year</option>
+                        <option value="Fifth Year">Fifth Year</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="interests">Areas of Interest</label>
+                    <textarea id="interests" name="interests" rows="4" placeholder="Tell us about your interests (e.g., Frontend Design, Backend, Hackathons)..." required></textarea>
+                </div>
+
+                <button type="submit">Submit Membership Application</button>
+            </form>
+
+            <div class="contact-info-box">
+                <p><strong>Club Official Email:</strong> codingclub@university.edu</p>
+                <p><strong>Office Location:</strong> Faculty of Engineering &amp; IT, Building B, Room 210</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Coding &amp; Web Development Club | Created by Hadeel Al-Banna</p>
+    </footer>
+
+</body>
+</html>
